@@ -35,7 +35,7 @@ Built with **FastAPI**, **PostgreSQL** and **React**.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/inventory-studio.git
+git clone https://github.com/GihanthaDeshabi/inventory-studio.git
 cd inventory-studio
 ```
 
