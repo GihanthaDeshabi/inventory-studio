@@ -1,0 +1,8 @@
+{
+  "short_name": "Inventory",
+  "name": "Inventory Studio",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#08090c",
+  "background_color": "#08090c"
+}

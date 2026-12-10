@@ -1,0 +1,24 @@
+/* Base reset and font smoothing */
+* { box-sizing: border-box; }
+html, body, #root { min-height: 100%; }
+html { background: #08090c; color-scheme: dark; }
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+#root { background: transparent; }
+
+::selection { background: rgba(212, 180, 120, 0.28); color: #fff; }
+
+/* Refined scrollbars */
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+  border: 2px solid #08090c;
+}
+::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, 0.16); }
